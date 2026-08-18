@@ -27,6 +27,7 @@
 - [色号速查](Color-Codes) — 立邦/多乐士常用色号库
 - [表面质感决策](Surface-Texture) — 光面 vs 麻面，怎么选
 - [风格模板](Style-Templates) — 5 种主流风格完整配色
+- [图纸类型识别](Drawing-Types) — 3D/效果图/CAD 怎么读
 - [常见避坑](Common-Mistakes) — 10 条最常犯的错误
 - [地区适配](Regional-Tips) — 华南/华东/华北材料选择
 - [实战案例](Real-Example) — 真实户型改造方案

@@ -5,6 +5,7 @@
 - [色号速查](Color-Codes)
 - [表面质感决策](Surface-Texture)
 - [风格模板](Style-Templates)
+- [图纸类型识别](Drawing-Types)
 - [常见避坑](Common-Mistakes)
 - [地区适配](Regional-Tips)
 - [实战案例](Real-Example)
